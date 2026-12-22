@@ -1,0 +1,19 @@
+name: seo-aeo-geo
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: marketing
+  tags:
+    - marketing
+    - seo
+    - ai-search
+    - audit
+    - remote
+about:
+  title: SEO·AEO·GEO
+  description: Audit any public page as Google and AI search crawlers see it and get prioritized fixes a coding agent can apply
+  icon: https://www.google.com/s2/favicons?domain=seoaeogeo.app&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://seoaeogeo.app/mcp
